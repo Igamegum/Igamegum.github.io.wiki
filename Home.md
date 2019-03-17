@@ -19,5 +19,6 @@
   * gdb
   * strace
   * tcpdump
+  * netstat
 
    
